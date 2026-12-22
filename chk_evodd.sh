@@ -13,4 +13,4 @@ else
 	echo "$num is the odd number"
 fi
 
-echo " $a Shell script ended"
+echo "Shell script ended"
